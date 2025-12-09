@@ -51,7 +51,7 @@ export const mockUsers: User[] = [
 	{
 		id: 'user-1',
 		name: 'Admin User',
-		email: 'admin@juskode.com',
+		email: 'admin@sample.com',
 		role: 'admin',
 		status: 'active',
 		lastLogin: '2024-12-09T10:30:00Z',
@@ -60,7 +60,7 @@ export const mockUsers: User[] = [
 	{
 		id: 'user-2',
 		name: 'Manager One',
-		email: 'manager1@juskode.com',
+		email: 'manager1@sample.com',
 		role: 'manager',
 		status: 'active',
 		lastLogin: '2024-12-09T09:15:00Z',
@@ -69,7 +69,7 @@ export const mockUsers: User[] = [
 	{
 		id: 'user-3',
 		name: 'Viewer User',
-		email: 'viewer@juskode.com',
+		email: 'viewer@sample.com',
 		role: 'viewer',
 		status: 'active',
 		lastLogin: '2024-12-08T14:20:00Z',
@@ -78,7 +78,7 @@ export const mockUsers: User[] = [
 	{
 		id: 'user-4',
 		name: 'Manager Two',
-		email: 'manager2@juskode.com',
+		email: 'manager2@sample.com',
 		role: 'manager',
 		status: 'inactive',
 		lastLogin: '2024-12-01T08:00:00Z',

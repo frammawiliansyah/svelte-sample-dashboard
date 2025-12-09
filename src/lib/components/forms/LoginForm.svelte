@@ -42,7 +42,7 @@
 			bind:value={email}
 			required
 			class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
-			placeholder="admin@juskode.com"
+			placeholder="admin@sample.com"
 		/>
 	</div>
 
