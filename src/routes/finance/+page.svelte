@@ -63,12 +63,12 @@
 	function formatCurrency(amount: number) {
 		const validAmount = Number(amount) || 0;
 		if (isNaN(validAmount) || !isFinite(validAmount)) {
-			return 'Rp 0';
+			return '$0.00';
 		}
-		return new Intl.NumberFormat('id-ID', {
+		return new Intl.NumberFormat('en-US', {
 			style: 'currency',
-			currency: 'IDR',
-			minimumFractionDigits: 0
+			currency: 'USD',
+			minimumFractionDigits: 2
 		}).format(validAmount);
 	}
 

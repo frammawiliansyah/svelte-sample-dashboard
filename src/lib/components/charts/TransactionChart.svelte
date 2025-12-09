@@ -110,10 +110,10 @@
 				y: {
 					formatter: (val: number, opts: any) => {
 						if (opts.seriesIndex === 0) {
-							return new Intl.NumberFormat('id-ID', {
+							return new Intl.NumberFormat('en-US', {
 								style: 'currency',
-								currency: 'IDR',
-								minimumFractionDigits: 0
+								currency: 'USD',
+								minimumFractionDigits: 2
 							}).format(val);
 						}
 						return `${val} transactions`;
@@ -127,13 +127,13 @@
 							colors: '#6B7280'
 						},
 						formatter: (val: number) => {
-							if (val >= 1000000) return `Rp${(val / 1000000).toFixed(1)}M`;
-							if (val >= 1000) return `Rp${(val / 1000).toFixed(0)}K`;
-							return `Rp${val}`;
+							if (val >= 1000000) return `$${(val / 1000000).toFixed(1)}M`;
+							if (val >= 1000) return `$${(val / 1000).toFixed(0)}K`;
+							return `$${val.toFixed(2)}`;
 						}
 					},
 					title: {
-						text: 'Revenue (IDR)',
+						text: 'Revenue (USD)',
 						style: {
 							color: '#6B7280'
 						}
